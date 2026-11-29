@@ -1,11 +1,3 @@
 {
-	"posts": [
-		{
-			"date": "2026-11-29 12:48:44",
-			"id": "17959529244721",
-			"image": "images/17959529244721_47141.jpg",
-			"text": "Just a Test",
-			"title": "HELLO"
-		}
-	]
+	"posts": []
 }
